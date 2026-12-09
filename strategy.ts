@@ -1,5 +1,6 @@
 // SPDX-License-Identifier: MIT
 // Rotated-wave momentum bot for the pump.fun bonding-curve replay (agent-fun/replay/v2).
+// v2 re-authoring: repo files rewritten in full for transcript coverage; logic unchanged.
 //
 // One entry door: mature momentum. A curve qualifies when its recent tape shows
 // accelerating net inflow from many distinct buyers, real SOL reserves in a
